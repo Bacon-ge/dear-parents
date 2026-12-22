@@ -1,0 +1,27 @@
+{
+ "head": "Vertical 9:16 talking-head video, single continuous shot, starting exactly from the reference first frame: the same Chinese {person} at the same desk in the same room, same clothes, same framing. Camera locked on a tripod at eye level, no zoom, no cut. {He} talks straight to the camera like a lively, experienced teacher chatting with a parent, in standard Mandarin Chinese: expressive eyebrows, small nods, hands moving naturally with every sentence at chest height, always fully visible, never covering the face. Between sentences {he} pauses for about half a second with mouth closed and hands resting on the desk. ",
+ "tail": " Then both hands rest on the desk, mouth closed, and {he} holds still. Natural anatomically correct hands with five fingers. Realistic documentary look, sharp focus, natural colors. AUDIO: only {his} voice in a quiet room. No background music, no sound effects. No subtitles, no on-screen text, no logos.",
+ "ordinal": ["Sentence one, ", "Sentence two, ", "Sentence three, "],
+ "clips": {
+  "开场": {"use": "劝阻或点名：先别……、最吃亏的是……", "gestures": [
+    {"tag": "摆手", "only": "negative", "en": "{he} gently waves one open palm side to side as if saying don't"},
+    {"tag": "比量", "en": "{he} holds both hands up at chest height, shoulder-width apart, palms facing each other, as if showing the size of a box"},
+    {"tag": "摇头", "en": "{he} lowers both hands to the desk, frowns slightly and slowly shakes {his} head while speaking"}]},
+  "着急": {"use": "替他说出担心和反驳", "gestures": [
+    {"tag": "按胸口", "en": "{he} places one palm on {his} chest, concerned"},
+    {"tag": "往旁边指", "en": "{he} gestures with an open hand toward one side, as if mentioning other people"},
+    {"tag": "下压", "en": "{he} presses both palms gently downward in front of {him} as if calming someone"}]},
+  "数数": {"use": "第一、第二、第三。稿子里有编号才用", "gestures": [
+    {"tag": "数一", "only": "pinned", "en": "{he} raises {his} right hand with only the index finger up"},
+    {"tag": "数二", "only": "pinned", "en": "{he} raises {his} right hand with index and middle fingers up"},
+    {"tag": "摊手", "en": "{he} opens both palms upward in front of {his} chest as if presenting something"}]},
+  "讲理": {"use": "讲道理、讲事情经过。没有编号时代替“数数”", "gestures": [
+    {"tag": "托手", "en": "{he} holds one palm up in front of {his} chest as if weighing something"},
+    {"tag": "左右对比", "en": "{he} moves both hands to {his} left, then to {his} right, as if comparing two things"},
+    {"tag": "点头", "en": "{he} rests one hand on the desk and nods slowly, sincere"}]},
+  "收尾": {"use": "最后几句：说心里话、让他今晚做什么", "gestures": [
+    {"tag": "按胸口", "en": "{he} places one palm on {his} chest, sincere"},
+    {"tag": "手往外递", "en": "{he} leans slightly forward and extends one open palm toward the camera, warm"},
+    {"tag": "微笑点头", "en": "{he} rests both hands on the desk and nods once with a gentle smile"}]}
+ }
+}

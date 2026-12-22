@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+*.mp4
+*.wav
+.elder-talk/
+!docs/demo.mp4

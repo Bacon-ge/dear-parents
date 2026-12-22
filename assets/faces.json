@@ -1,0 +1,29 @@
+{
+ "frame": "竖版 9:16 真实视频截图，不是写真。{who}。坐在桌子后面，正对镜头，眼睛平视镜头，神情亲切认真，嘴自然闭合。双手松松地放在桌面上，完整可见，每只手五根手指。{room}。机位固定在正前方，与眼睛同高，半身中景：头顶上方留出画面高度约五分之一的空白，脸在画面上半部中间，胸口和双手在画面下半部，身体两侧留有空间。柔和均匀的正面光，肤色自然，有真实的皱纹和皮肤纹理，衣服有真实的褶皱，背景略微虚化但看得清。普通摄像机拍摄的质感，不磨皮，不摆拍，没有任何文字、标志、字幕。",
+ "presets": {
+  "女班主任": {
+   "gender": "女",
+   "who": "一位五十出头的中国女老师，齐耳短发，夹着几缕灰白，戴细黑框眼镜，深红色针织开衫，里面是白衬衫",
+   "room": "背景是学校办公室，书架上放着书和文件夹，窗边有一盆绿植",
+   "en": "female class teacher (early fifties, short neat dark hair with grey strands, thin dark-framed glasses, maroon knit cardigan over a white collared shirt)"
+  },
+  "教导主任": {
+   "gender": "男",
+   "who": "一位五十多岁的中国男老师，短发梳得整齐，两鬓有白发，戴无框眼镜，藏青色西装外套，白衬衫不打领带",
+   "room": "背景是书房，身后是一整面木书架",
+   "en": "male teacher (late fifties, neat short hair with grey temples, rimless glasses, navy jacket over a white shirt)"
+  },
+  "邻家阿姨": {
+   "gender": "女",
+   "who": "一位六十岁左右的中国阿姨，花白短卷发，面相和善，浅灰色毛衣",
+   "room": "背景是整洁的家里客厅，有一个木柜和一盏暖色台灯",
+   "en": "woman (about sixty, short curly grey hair, kind face, light grey sweater)"
+  },
+  "退休老师傅": {
+   "gender": "男",
+   "who": "一位六十五岁左右的中国老先生，花白短发，面色红润，深灰色中式立领外套",
+   "room": "背景是安静的茶室，木桌上有一只白瓷茶杯，后面是博古架",
+   "en": "man (about sixty-five, short grey hair, dark grey stand-collar jacket)"
+  }
+ }
+}
