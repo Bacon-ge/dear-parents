@@ -24,7 +24,7 @@
 
 <table>
 <tr>
-<td width="34%"><a href="docs/demo.mp4"><img src="docs/demo.gif" alt="样片片段：老师边讲边比手势，字幕是“越干越有劲，硬逼着干的，三天就想跑”" width="100%"></a></td>
+<td width="34%"><a href="https://cdn.jsdelivr.net/gh/Bacon-ge/elder-talk@main/docs/demo.mp4"><img src="docs/demo.gif" alt="样片片段：老师边讲边比手势，字幕是“越干越有劲，硬逼着干的，三天就想跑”" width="100%"></a></td>
 <td>
 
 **我给的观点**
@@ -37,7 +37,7 @@
 
 **成片**
 
-[《寒假别催实习》](docs/demo.mp4)，1 分 54 秒。左边的动图没有声音，点它看完整的。稿子全文和出处在[这里](examples/样片_寒假别催实习.md)。
+[《寒假别催实习》](https://cdn.jsdelivr.net/gh/Bacon-ge/elder-talk@main/docs/demo.mp4)，1 分 54 秒。左边的动图没有声音，点它看完整的。稿子全文和出处在[这里](examples/样片_寒假别催实习.md)。
 
 </td>
 </tr>
@@ -75,7 +75,7 @@
 | Codex | `~/.agents/skills/elder-talk` |
 | Gemini CLI | `~/.gemini/skills/elder-talk` |
 
-1. 有 git 就 `git clone --depth 1 https://github.com/Bacon-ge/elder-talk 目标文件夹`。没有 git 不用装，下载 https://github.com/Bacon-ge/elder-talk/archive/refs/heads/main.zip ，解压后把 `elder-talk-main` 改名放过去。
+1. 有 git 就 `git clone --depth 1 https://github.com/Bacon-ge/elder-talk 目标文件夹`。没有 git 不用装，运行 `curl -L https://github.com/Bacon-ge/elder-talk/archive/refs/heads/main.tar.gz | tar xz`，把解出来的 `elder-talk-main` 改名放过去。别用 zip 包加 `unzip` 命令，中文文件名会出错。
 2. 目标文件夹已经在了，先看是不是旧版：是就更新，不是就问用户，别直接覆盖。
 3. 装好后直接读那里的 `SKILL.md`，按它带用户做首次设置，不用等重启。
 
@@ -98,7 +98,7 @@
 | | 自带的 | 不满意的话 |
 |---|---|---|
 | 讲法 | 观念扭转、提醒避坑、实用清单、人生忠告、故事 | 说清楚给谁看、想让他们做什么，它帮你挑 |
-| 声音 | [女班主任](assets/voices/女班主任.mp3)、[邻家阿姨](assets/voices/邻家阿姨.mp3)、[教导主任](assets/voices/教导主任.mp3)、[大学辅导员](assets/voices/大学辅导员.mp3)、[退休老师傅](assets/voices/退休老师傅.mp3)，点开能试听 | 用一句话描述，比如“六十岁的阿姨，嗓门亮，说话快”，现造一个 |
+| 声音 | [女班主任](https://cdn.jsdelivr.net/gh/Bacon-ge/elder-talk@main/assets/voices/%E5%A5%B3%E7%8F%AD%E4%B8%BB%E4%BB%BB.mp3)、[邻家阿姨](https://cdn.jsdelivr.net/gh/Bacon-ge/elder-talk@main/assets/voices/%E9%82%BB%E5%AE%B6%E9%98%BF%E5%A7%A8.mp3)、[教导主任](https://cdn.jsdelivr.net/gh/Bacon-ge/elder-talk@main/assets/voices/%E6%95%99%E5%AF%BC%E4%B8%BB%E4%BB%BB.mp3)、[大学辅导员](https://cdn.jsdelivr.net/gh/Bacon-ge/elder-talk@main/assets/voices/%E5%A4%A7%E5%AD%A6%E8%BE%85%E5%AF%BC%E5%91%98.mp3)、[退休老师傅](https://cdn.jsdelivr.net/gh/Bacon-ge/elder-talk@main/assets/voices/%E9%80%80%E4%BC%91%E8%80%81%E5%B8%88%E5%82%85.mp3)，点开能试听 | 用一句话描述，比如“六十岁的阿姨，嗓门亮，说话快”，现造一个 |
 | 形象 | 女班主任、教导主任、邻家阿姨、退休老师傅 | 描述长相和背景，让它画；也可以用 ChatGPT、Gemini 画好给它 |
 | 长度 | 1 分多钟 | 2 分钟左右 |
 | 嘴型 | 不对口型，靠手势和停顿配合声音，不另收钱 | 加钱对口型，价格在下面 |
