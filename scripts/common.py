@@ -5,8 +5,8 @@ from pathlib import Path
 import imageio_ffmpeg
 
 ROOT = Path(__file__).resolve().parents[1]
-HOME = Path(os.environ.get('ELDER_TALK_HOME') or Path.home() / '.elder-talk')
-WORK = Path(os.environ.get('ELDER_TALK_WORK') or Path.home() / 'elder-talk-videos')
+HOME = Path(os.environ.get('DEAR_PARENTS_HOME') or Path.home() / '.dear-parents')
+WORK = Path(os.environ.get('DEAR_PARENTS_WORK') or Path.home() / 'dear-parents-videos')
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 W, H, FPS = 1080, 1920, 30
 COLOR = ['-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709']
@@ -110,7 +110,7 @@ def font_file():
     global _font
     if _font: return _font
     from PIL import ImageFont
-    own = os.environ.get('ELDER_TALK_FONT') or config().get('font')
+    own = os.environ.get('DEAR_PARENTS_FONT') or config().get('font')
     asset = [str(p) + ':SC:Semibold' for p in Path('/System/Library/AssetsV2').glob('com_apple_MobileAsset_Font*/*/AssetData/PingFang.ttc')] if sys.platform == 'darwin' else []
     for c in ([own + '::'] if own else []) + asset + FONTS:
         f, fam, sty = c.rsplit(':', 2)
@@ -119,7 +119,7 @@ def font_file():
             try: n = ImageFont.truetype(f, 20, index=i).getname()
             except OSError: break
             if fam in (n[0] or '') and sty in (n[1] or ''): _font = (f, i); return _font
-    raise Stop('电脑上没找到中文粗体字。请装一个（例如思源黑体 Bold），再把字体文件路径写进 ELDER_TALK_FONT。')
+    raise Stop('电脑上没找到中文粗体字。请装一个（例如思源黑体 Bold），再把字体文件路径写进 DEAR_PARENTS_FONT。')
 
 
 han = lambda s: re.sub(r'[^\u4e00-\u9fff]', '', s)

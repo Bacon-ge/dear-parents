@@ -79,7 +79,7 @@ def speak(text, voice, instruction, rate, dst):
     return [[w['text'], w['begin_time'] / 1000, w['end_time'] / 1000] for w in words]
 
 
-def make_voice(prompt, preview, prefix='elder'):
+def make_voice(prompt, preview, prefix='parents'):
     r = json.load(post('/services/audio/tts/customization', {'model': 'voice-enrollment', 'input': {'action': 'create_voice', 'target_model': TTS, 'voice_prompt': prompt,
         'preview_text': preview, 'prefix': prefix, 'language_hints': ['zh']}, 'parameters': {'sample_rate': 48000, 'response_format': 'wav'}}))
     log('新建音色', 1); return r['output']['voice_id']

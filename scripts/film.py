@@ -112,7 +112,7 @@ def units(P, pj, narr):
 
 
 def match(Q, pins, N, off):
-    tmp = tempfile.mkdtemp(prefix='elder-')
+    tmp = tempfile.mkdtemp(prefix='parents-')
     try: return _match(Q, pins, N, off, tmp)
     except BaseException: shutil.rmtree(tmp, ignore_errors=True); raise  # 解码后的画面有几个 GB，出错也要清掉
 
@@ -214,7 +214,7 @@ def sharpen(f):
     if out.exists() and out.stat().st_mtime > f.stat().st_mtime: return out
     p = probe(f); tmp = out.with_name(out.stem + '.tmp.mp4'); post = 'unsharp=5:5:0.6:5:5:0,format=yuv420p'; tool = None
     if sys.platform == 'darwin' and (p['w'], p['h']) == (720, 1280) and shutil.which('swiftc'):
-        tool = Path(tempfile.gettempdir()) / 'elder_upscale'; src = ROOT / 'scripts/upscale_mac.swift'
+        tool = Path(tempfile.gettempdir()) / 'parents_upscale'; src = ROOT / 'scripts/upscale_mac.swift'
         if (not tool.exists() or tool.stat().st_mtime < src.stat().st_mtime) and subprocess.run(['swiftc', '-O', str(src), '-o', str(tool)], capture_output=True).returncode: tool = None
     if tool:
         a = subprocess.Popen([FFMPEG, '-v', 'error', '-i', str(f), '-an', '-vf', f'fps={SRC},scale=720:1280:out_color_matrix=bt709,format=nv12', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)

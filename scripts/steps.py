@@ -383,12 +383,12 @@ def ask_key(terminal):
     """弹一个系统小窗收密钥，字不显示出来，也不经过对话。"""
     if terminal: import getpass; return getpass.getpass(ASK + '\n密钥：')
     if sys.platform == 'darwin':
-        r = subprocess.run(['osascript', '-e', f'tell application "System Events"\nactivate\nreturn text returned of (display dialog "{ASK}" default answer "" with hidden answer with title "elder-talk" buttons {{"取消", "保存"}} default button "保存" giving up after 300)\nend tell'], capture_output=True, text=True)
+        r = subprocess.run(['osascript', '-e', f'tell application "System Events"\nactivate\nreturn text returned of (display dialog "{ASK}" default answer "" with hidden answer with title "dear-parents" buttons {{"取消", "保存"}} default button "保存" giving up after 300)\nend tell'], capture_output=True, text=True)
         if r.returncode and 'User canceled' not in r.stderr and '-128' not in r.stderr: raise Stop('弹不出输入窗。请用户自己在终端里运行：uv run scripts/et.py key --terminal')
         return r.stdout.strip()
     try:
         import tkinter as tk; from tkinter import simpledialog
-        w = tk.Tk(); w.withdraw(); w.attributes('-topmost', True); return simpledialog.askstring('elder-talk', ASK, show='*', parent=w) or ''
+        w = tk.Tk(); w.withdraw(); w.attributes('-topmost', True); return simpledialog.askstring('dear-parents', ASK, show='*', parent=w) or ''
     except Exception: raise Stop('弹不出输入窗。请用户自己在终端里运行：uv run scripts/et.py key --terminal')
 
 

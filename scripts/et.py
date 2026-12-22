@@ -2,7 +2,7 @@
 # requires-python = ">=3.12,<3.14"
 # dependencies = ["numpy>=1.26,<3", "opencv-python-headless>=4.9,<5", "pillow>=10.3,<13", "imageio-ffmpeg>=0.5.1,<1", "playwright>=1.48,<2"]
 # ///
-"""elder-talk 唯一入口。uv run scripts/et.py 命令    不带命令 = 看现在到哪一步、下一步做什么。"""
+"""dear-parents 唯一入口。uv run scripts/et.py 命令    不带命令 = 看现在到哪一步、下一步做什么。"""
 import argparse, sys, time
 from http.client import HTTPException
 from pathlib import Path
@@ -36,7 +36,7 @@ if __name__ == '__main__':
     a = A.parse_args(); t = time.time()
     try: getattr(S, 'do_' + (a.cmd or 'status').replace('-', '_'))(a)
     except Stop as e: sys.exit(f'停下了：{e}')
-    except PermissionError as x: sys.exit(f'停下了：系统不让读写这个文件：{x.filename}。它可能正被播放器打开，关掉再试；AI 工具有沙盒的，要放行 ~/.elder-talk 和 ~/elder-talk-videos。')
+    except PermissionError as x: sys.exit(f'停下了：系统不让读写这个文件：{x.filename}。它可能正被播放器打开，关掉再试；AI 工具有沙盒的，要放行 ~/.dear-parents 和 ~/dear-parents-videos。')
     except KeyboardInterrupt: sys.exit('已中断')
     except (HTTPException, URLError, ConnectionError, TimeoutError): sys.exit('停下了：网络中途断了。已做好的部分都留着，重跑同一条命令就会接着做。')
     if a.cmd in ('voice', 'film', 'clips', 'shoot', 'face-draw', 'lipsync'): print(f'用时 {time.time() - t:.0f} 秒')

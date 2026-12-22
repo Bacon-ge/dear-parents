@@ -1,5 +1,5 @@
 """替用户操作 Google Flow 网页：画形象、做画面、下载。
-用一个单独的 Chrome（资料放在 ~/.elder-talk/chrome，和用户平时的浏览器分开）。用户只在那个窗口里登录一次；
+用一个单独的 Chrome（资料放在 ~/.dear-parents/chrome，和用户平时的浏览器分开）。用户只在那个窗口里登录一次；
 这里不碰密码、不读 cookie、不调内部接口、不处理人机验证，只点网页上人能点的按钮。
 网址带 hl=en，界面固定成英文，所以账号是什么语言都一样。Flow 改版时，只需要改这个文件。"""
 import json, os, re, shutil, socket, subprocess, time
@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib import request
 from common import HOME, Stop, config
 
-PORT = int(os.environ.get('ELDER_TALK_FLOW_PORT') or 9417)
+PORT = int(os.environ.get('DEAR_PARENTS_FLOW_PORT') or 9417)
 URL = 'https://flow.google.com/'
 VIDEO, COST = 'Veo 3.1 - Lite', 10
 EN = lambda u: u.split('?')[0] + '?hl=en'
@@ -16,7 +16,7 @@ EN = lambda u: u.split('?')[0] + '?hl=en'
 
 # ---------- 浏览器 ----------
 def chrome():
-    c = [os.environ.get('ELDER_TALK_CHROME'), '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', str(Path.home() / 'Applications/Google Chrome.app/Contents/MacOS/Google Chrome')]
+    c = [os.environ.get('DEAR_PARENTS_CHROME'), '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', str(Path.home() / 'Applications/Google Chrome.app/Contents/MacOS/Google Chrome')]
     c += [os.path.join(os.environ.get(k, ''), r'Google\Chrome\Application\chrome.exe') for k in ('PROGRAMFILES', 'PROGRAMFILES(X86)', 'LOCALAPPDATA')] if os.name == 'nt' else [shutil.which(x) for x in ('google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser')]
     f = next((x for x in c if x and Path(x).is_file()), None)
     if not f: raise Stop('没找到 Google Chrome。请先装好：https://www.google.com/chrome/')
